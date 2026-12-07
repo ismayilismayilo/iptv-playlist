@@ -1,30 +1,98 @@
 #EXTM3U
-#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="IctimaiTV.az@SD" tvg-logo="https://i.imgur.com/HzY4VMo.png",Ictimai TV
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="XezerTV.az@SD" tvg-logo="https://tvstream.az/assets/xezertv.jpg",Xəzər TV
+https://xezer.tvstream.az/hls/stream/index.m3u8
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="AzTV.az@SD" tvg-logo="https://i.imgur.com/snBMMeH.png",AzTV HD
+https://az.tvstream.az/hls/stream9/index.m3u8
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="AzadTV.az@SD" tvg-logo="https://i.imgur.com/rDYSoRL.png",ATV (Azad Azərbaycan TV)
+https://atv.tvstream.az/hls/stream7/index.m3u8
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="IdmanTV.az@SD" tvg-logo="https://tvstream.az/assets/idmantv.jpg",İdman TV
+https://idman.tvstream.az/hls/stream4/index.m3u8
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="IctimaiTV.az@SD" tvg-logo="https://i.imgur.com/HzY4VMo.png",İctimai TV (İTV)
+https://ictimai.tvstream.az/hls/stream6/index.m3u8
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="CBCSport.az@SD" tvg-logo="https://tvstream.az/assets/cbcsport.png",CBC Sport
+https://cbcsport.tvstream.az/hls/stream3/index.m3u8
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="RealTV.az@SD" tvg-logo="https://tvstream.az/assets/realtv.jpg",Real TV
+https://realtv.tvstream.az/hls/stream2/index.m3u8
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="BakuTV.az@SD" tvg-logo="https://i.imgur.com/r4FzxSg.png",Baku TV
+https://bakutv.tvstream.az/hls/stream11/index.m3u8
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="ARB.az@SD" tvg-logo="https://tvstream.az/assets/arb.jpg",ARB TV
+https://arb.tvstream.az/hls/stream5/index.m3u8
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="ARB24.az@SD" tvg-logo="https://tvstream.az/assets/arb24.png",ARB 24
+https://arb24.tvstream.az/hls/stream/index.m3u8
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="SpaceTV.az@SD" tvg-logo="https://tvstream.az/assets/spacetv.jpg",Space TV
+https://space.tvstream.az/hls/stream8/index.m3u8
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="MedeniyyetTV.az@SD" tvg-logo="https://i.imgur.com/PlvaDIa.png",Mədəniyyət TV
+https://medeniyyet.tvstream.az/hls/stream10/index.m3u8
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="DunyaTV.az@SD" tvg-logo="https://tvstream.az/assets/dunyatv.png",Dünya TV
+https://stream.dunyatv.az/live/dunyatv.m3u8
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="IctimaiTV.az@SD" tvg-logo="https://i.imgur.com/HzY4VMo.png",İctimai TV (Ehtiyat)
 https://live.itv.az/itv.m3u8
-#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="AzTV.az@SD" tvg-logo="https://i.imgur.com/snBMMeH.png",Az TV (1080p)
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="AzTV.az@SD" tvg-logo="https://i.imgur.com/snBMMeH.png",AzTV (Ehtiyat 1080p)
 https://str.yodacdn.net/azertv/index.m3u8
-#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="MedeniyyetTV.az@SD" tvg-logo="https://i.imgur.com/PlvaDIa.png",Medeniyyet TV (1080p)
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="MedeniyyetTV.az@SD" tvg-logo="https://i.imgur.com/PlvaDIa.png",Mədəniyyət TV (Ehtiyat 1080p)
 https://str.yodacdn.net/medeniyyettele/index.m3u8
-#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="BakuTV.az@SD" tvg-logo="https://i.imgur.com/r4FzxSg.png",Baku.TV
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="BakuTV.az@SD" tvg-logo="https://i.imgur.com/r4FzxSg.png",Baku TV (Ehtiyat)
 https://rtmp.baku.tv/hls/bakutv.m3u8
-#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="APATv.az@SD" tvg-logo="https://i.imgur.com/2CSW4V4.png",APA Tv (1080p)
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="APATv.az@SD" tvg-logo="https://i.imgur.com/2CSW4V4.png",APA TV (1080p)
 http://stream.apa.tv/apastream/index.m3u8
 #EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="AyazTV.az@SD" tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png",Ayaz TV (720p)
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
-#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="AzadTV.az@SD" tvg-logo="https://i.imgur.com/rDYSoRL.png" http-referrer="No response" http-user-agent="No response",Azad TV (1080p)
-#EXTVLCOPT:http-referrer=No response
-#EXTVLCOPT:http-user-agent=No response
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="AzadTV.az@SD" tvg-logo="https://i.imgur.com/rDYSoRL.png",ATV (Ehtiyat 1080p)
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
 #EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="Kanal35.az@SD" tvg-logo="https://live.ntv.az/kanal35.png",Kanal 35 (720p)
 https://str2.yodacdn.net/kanal35/index.m3u8
-#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="NaxcivanTV.az@SD" tvg-logo="https://i.imgur.com/8yLFkdE.png",Naxcivan TV (720p)
+#EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="NaxcivanTV.az@SD" tvg-logo="https://i.imgur.com/8yLFkdE.png",Naxçıvan TV (720p)
 https://str2.yodacdn.net/ntv/video.m3u8
 #EXTINF:-1 group-title="1 | Azərbaycan" tvg-id="AzStarTV.ca@SD" tvg-logo="https://i.imgur.com/di3XX5L.png",Az Star TV (1080p)
 https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="NOW.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/NOW_T%C3%BCrkiye_logo.svg/960px-NOW_T%C3%BCrkiye_logo.svg.png",NOW TV (FOX)
+https://uyumsoft.ercdn.net/nowtv/nowtv.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="ShowTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Show_TV_logo.svg/960px-Show_TV_logo.svg.png",Show TV (1080p)
+https://ciner-live.daioncdn.net/showtv/showtv.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="KanalD.tr@SD" tvg-logo="https://i.imgur.com/9o1atM6.png",Kanal D (1080p)
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="StarTV.tr@SD" tvg-logo="https://i.imgur.com/9O3DHRB.png",Star TV (720p)
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="ATV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Atv_logo_2010.svg/960px-Atv_logo_2010.svg.png",ATV (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="TV8.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png",TV8 (1080p)
+https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="BeyazTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/30/Beyaz_TV_logosu.png",Beyaz TV (1080p)
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="Kanal7.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Kanal_7_logo.svg/960px-Kanal_7_logo.svg.png",Kanal 7 (1080p)
+https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="TRT1.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png",TRT 1 (1440p)
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="TRTHaber.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png",TRT Haber (720p)
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="NTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png",NTV (Turkiye)
+https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="HaberturkTV.tr@SD" tvg-logo="https://i.imgur.com/6Tw3rUp.png",Haberturk TV (720p) [Not 24/7]
+https://tv.ensonhaber.com/haberturk/haberturk.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="AHaber.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png",A Haber (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="ASpor.tr@SD" tvg-logo="https://i.imgur.com/ZhkZzLf.png",A Spor SD (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="HalkTV.tr@SD" tvg-logo="https://i.imgur.com/xM0HA30.png",Halk TV SD (1080p)
+https://halktv-live.daioncdn.net/halktv/halktv.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="CNBCe.tr@SD" tvg-logo="https://s.cnbce.com/dist/images/logo-nav.png",CNBC-e
+https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="TGRTHaber.tr@SD" tvg-logo="https://i.imgur.com/PrxwKDw.png",TGRT Haber (720p)
+https://canli.tgrthaber.com/tgrt.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="HaberGlobal.tr@SD" tvg-logo="https://i.imgur.com/fu6XeGS.png",Haber Global (720p) [Not 24/7]
+https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="24TV.tr@SD" tvg-logo="https://i.imgur.com/8FO41es.png",24 TV (720p)
+https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="360.tr@SD" tvg-logo="https://i.imgur.com/agn47sQ.png",360 (720p) [Not 24/7]
+https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="A2TV.tr@SD" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png",A2TV (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="HTSporTV.tr@SD" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png",HTSpor TV (1080p)
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="Kanal7Avrupa.tr@SD" tvg-logo="https://i.imgur.com/wlfyj5l.png",Kanal 7 Avrupa (720p) [Not 24/7]
+https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
+#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="EuroD.tr@SD" tvg-logo="https://i.imgur.com/x9kHsXo.png",Euro D (720p)
+https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="TRTArabi.tr@SD" tvg-logo="https://i.imgur.com/dEfI2M9.png",TRT Arabi (1080p) [Not 24/7]
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="TRTAvaz.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png",TRT Avaz (720p)
@@ -41,54 +109,24 @@ https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="TRTEBA.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/TRT_EBA_TV_logo.svg/960px-TRT_EBA_TV_logo.svg.png",TRT EBA (720p)
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="StarTV.tr@SD" tvg-logo="https://i.imgur.com/9O3DHRB.png",Star TV (Turkiye) (720p)
-https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="KanalD.tr@SD" tvg-logo="https://i.imgur.com/9o1atM6.png",Kanal D (Turkiye) (1080p)
-https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="ATVAlanya.tr@SD" tvg-logo="https://i.imgur.com/bUwarR0.png",ATV Alanya (1080p)
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="TV8.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png",TV8 (Turkiye) (1080p)
-https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="NTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png",NTV (Turkiye)
-https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="HaberturkTV.tr@SD" tvg-logo="https://i.imgur.com/6Tw3rUp.png",Haberturk TV (720p) [Not 24/7]
-https://tv.ensonhaber.com/haberturk/haberturk.m3u8
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="HalkTV.tr@SD" tvg-logo="https://i.imgur.com/xM0HA30.png",Halk TV SD (1080p)
-https://halktv-live.daioncdn.net/halktv/halktv.m3u8
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="AHaber.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png",A Haber (1080p)
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="ASpor.tr@SD" tvg-logo="https://i.imgur.com/ZhkZzLf.png",A Spor SD (1080p)
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="TGRTHaber.tr@SD" tvg-logo="https://i.imgur.com/PrxwKDw.png",TGRT Haber (720p)
-https://canli.tgrthaber.com/tgrt.m3u8
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="Kanal7Avrupa.tr@SD" tvg-logo="https://i.imgur.com/wlfyj5l.png",Kanal 7 Avrupa (720p) [Not 24/7]
-https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="HaberGlobal.tr@SD" tvg-logo="https://i.imgur.com/fu6XeGS.png",Haber Global (720p) [Not 24/7]
-https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="FlashHaberTV.tr@SD" tvg-logo="",Flash Haber TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="24TV.tr@SD" tvg-logo="https://i.imgur.com/8FO41es.png",24 TV (720p)
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="Kanal3.tr@SD" tvg-logo="https://i.imgur.com/eXErSv0.png",Kanal 3 (1080p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="A2TV.tr@SD" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png",A2TV (1080p)
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="AlanyaPostaTV.tr@SD" tvg-logo="https://i.imgur.com/a3w9eFe.png",Alanya Posta TV (1080p)
 https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="AnadoluNetTV.tr@SD" tvg-logo="https://www.anadolunettv.com/d/r/logo.png",Anadolu Net TV (1080p)
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="ASTV.tr@SD" tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png",AS TV (900p)
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="CNBCe.tr@SD" tvg-logo="https://s.cnbce.com/dist/images/logo-nav.png",CNBC-e
-https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="DiyanetTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/960px-Diyanet_TV_logo.svg.png",Diyanet TV (1080p)
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="EdessaTV.tr@SD" tvg-logo="https://i.imgur.com/rhU6j9I.png",Edessa TV (1080p)
 https://canli.edessatv.com/hls/stream.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="ERTV.tr@SD" tvg-logo="https://i.imgur.com/VDGEPrD.png",ERTV (1080p) [Geo-blocked]
 https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="HTSporTV.tr@SD" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png",HTSpor TV (1080p)
-https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="IlkeTV.tr@HD" tvg-logo="https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png",Ilke TV (1080p)
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="Kanal23.tr@SD" tvg-logo="https://i.imgur.com/3br8RCq.png",Kanal 23 (1080p)
@@ -139,8 +177,6 @@ http://176.65.153.26:6004/play/a02s/index.m3u8
 https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="VavTV.tr@SD" tvg-logo="https://i.imgur.com/jw0gB8L.png",Vav TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="360.tr@SD" tvg-logo="https://i.imgur.com/agn47sQ.png",360 (720p) [Not 24/7]
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="4UTV.tr@SD" tvg-logo="https://i.imgur.com/PexhKwp.png",4U TV (720p)
 https://hls.4utv.live/hls/stream.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="AksuTV.tr@SD" tvg-logo="https://i.imgur.com/mgDCKiy.png",Aksu TV (720p)
@@ -171,8 +207,6 @@ https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8
 https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="ETVKayseri.tr@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj",ETV Kayseri (720p)
 https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
-#EXTINF:-1 group-title="2 | Türkiyə" tvg-id="EuroD.tr@SD" tvg-logo="https://i.imgur.com/x9kHsXo.png",Euro D (720p)
-https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="FBTV.tr@SD" tvg-logo="https://i.imgur.com/qBVqtYd.png",FB TV
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 #EXTINF:-1 group-title="2 | Türkiyə" tvg-id="FinansTurkTV.tr@SD" tvg-logo="https://i.ibb.co/wBwmB1T/iY0osc7.png",Finans Turk TV (720p)
@@ -670,7 +704,7 @@ https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5c
 https://v0.trm.md/static/streaming-playlists/hls/d5fafab0-9c37-4746-9e7a-b2d6c0427015/master.m3u8
 #EXTINF:-1 group-title="3 | Rusiya" tvg-id="MyZenTV.fr@SD" tvg-logo="https://i.imgur.com/fIi8o0C.png",MyZen TV (1080p)
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-en-plex/playlist.m3u8
-#EXTINF:-1 group-title="3 | Rusiya" tvg-id="NasheLubimoeKinoUkraine.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d0/%D0%9D%D0%B0%D1%88%D0%B5_%D0%A3%D0%BB%D1%8E%D0%B1%D0%BB%D0%B5%D0%BD%D0%B5_%D0%9A%D1%96%D0%BD%D0%BE.webp" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Nashe Lubimoe Kino Ukraine (1080p)
+#EXTINF:-1 group-title="3 | Rusiya" tvg-id="NasheLubimoeKinoUkraine.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d0/%D0%9D%D0%B0%D1%88%D%B5_%D0%A3%D0%BB%D1%8E%D0%B1%D0%BB%D0%B5%D0%BD%D0%B5_%D0%9A%D1%96%D0%BD%D0%BE.webp" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Nashe Lubimoe Kino Ukraine (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://stream.mcquack.net/456/index.m3u8
 #EXTINF:-1 group-title="3 | Rusiya" tvg-id="NickelodeonCIS.kz@SD" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon CIS (1080p)
@@ -728,8 +762,6 @@ https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8
 https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="3 | Rusiya" tvg-id="Belarus4.by@Vitebsk" tvg-logo="https://i.imgur.com/XNkQrMr.png",Belarus-4 Vitebsk (1080p)
 https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8
-#EXTINF:-1 group-title="3 | Rusiya" tvg-id="NaxcivanTV.az@SD" tvg-logo="https://i.imgur.com/8yLFkdE.png",Naxcivan TV (720p)
-https://str2.yodacdn.net/ntv/video.m3u8
 #EXTINF:-1 group-title="3 | Rusiya" tvg-id="RadaTV.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png",Rada TV (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
 #EXTINF:-1 group-title="3 | Rusiya" tvg-id="RTRPlaneta.ru@CIS" tvg-logo="https://i.imgur.com/0YEahxs.png",RTR-Planeta (720p) [Geo-blocked]
